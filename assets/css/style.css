@@ -2484,7 +2484,7 @@ section {
 }
 
 /* Mostrar panel activo según tab seleccionado */
-#tab1:checked ~ .tarifa-content #altos-content,
+/* #tab1:checked ~ .tarifa-content #altos-content, */
 #tab2:checked ~ .tarifa-content #ramayon-content,
 #tab3:checked ~ .tarifa-content #molinos-content {
     display: block;
@@ -2639,7 +2639,7 @@ section {
         padding: 10px;
         font-size: 13px;
         text-align: center;
-        width: 33.33%;
+        width: 50%;
     }
 
     .table-tarifas {
